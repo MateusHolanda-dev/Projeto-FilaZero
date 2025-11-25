@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FilaZero</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="header">
+    <h1 class="logo">FilaZero</h1>
+    <nav class="nav">
+      <a href="#sobre">Sobre</a>
+      <a href="#func">Estabelecimentos</a>
+      <a href="#fila">Fila</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Simplifique sua fila</h1>
+      <p>Gerencie, acompanhe e reduza o tempo de espera com um sistema rápido e intuitivo.</p>
+      <button class="btn-primary" onclick="iniciarSistema()">Entrar na Fila</button>
+    </div>
+  </section>
+
+  <section id="func" class="features-section">
+    <h2>Estabelecimentos Disponíveis</h2>
+    <div class="features-grid">
+      <div class="feature-card"><h3>Fila da Lotérica</h3></div>
+      <div class="feature-card"><h3>Fila do SUS </h3></div>
+      <div class="feature-card"><h3>Fila do Posto de Saúde</h3></div>
+    </div>
+  </section>
+
+  <section id="fila" class="fila-section">
+    <h2>Fila Atual</h2>
+
+    <div class="fila-container">
+      <input id="nomeInput" type="text" placeholder="Digite seu nome">
+      <button class="btn-primary" onclick="adicionarPessoa()">Entrar na Fila</button>
+      <button class="btn-secondary" onclick="chamarProximo()">Chamar Próximo</button>
+
+      <ul class="lista-fila" id="listaFila"></ul>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
